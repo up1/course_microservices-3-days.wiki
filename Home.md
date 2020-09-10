@@ -1,4 +1,4 @@
-Welcome to the course_microservices-3-days wiki!
+Welcome to the course `Microservices workshop`
 
 * https://martinfowler.com/articles/microservices.html
 * https://samnewman.io/books/building_microservices/
