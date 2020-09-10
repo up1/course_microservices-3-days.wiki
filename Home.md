@@ -1,5 +1,6 @@
 Welcome to the course `Microservices workshop`
 
+* https://microservices.io/patterns/index.html
 * https://martinfowler.com/articles/microservices.html
 * https://samnewman.io/books/building_microservices/
 * https://martinfowler.com/articles/break-monolith-into-microservices.html
