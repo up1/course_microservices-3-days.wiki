@@ -10,3 +10,4 @@ Welcome to the course_microservices-3-days wiki!
 * https://martinfowler.com/articles/microservice-testing/#anatomy-modules
 * https://learning.oreilly.com/library/view/microservices-in-action/9781617294457/
 * https://blogs.oracle.com/developers/getting-started-with-microservices-part-one
+* https://www.infoq.com/articles/microservices-design-ideals
