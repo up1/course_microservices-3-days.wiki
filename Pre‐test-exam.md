@@ -30,11 +30,11 @@
 * C. Event streaming
 * D. Publish/Subscribe
 
-## 6. 
-* A.
-* B.
-* C.
-* D.
+## 6. Why is the 'Database per Service' pattern recommended in Microservices?
+* A. Reduce total storage cost
+* B. Simplify ACID transactions across the system
+* C. Use only one type of database technology
+* **D. Ensure loose coupling and independent deployment**
 
 ## 7. 
 * A.
