@@ -66,11 +66,11 @@
 * C. Creating different folders for CSS and JavaScript 
 * D. Splitting a database into multiple tables
 
-## 12. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 12. What is 'Loose Coupling' in a microservices context?
+* **A. Services can be modified and deployed without requiring changes in others**
+* B. Services are written in the same language
+* C. Services share the same memory space
+* D. Services use the same global configuration file
 
 ## 13. 
 * A. 
