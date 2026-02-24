@@ -59,3 +59,33 @@
 * **B. The ability to response quickly to change by deploying small features**
 * C. The number of developers on a project
 * D. The execution speed of a database query
+
+## 11. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 12. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 13. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 14. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 15. 
+* A. 
+* B. 
+* C. 
+* D. 
