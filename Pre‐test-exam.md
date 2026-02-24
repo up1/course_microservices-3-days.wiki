@@ -36,11 +36,11 @@
 * C. Use only one type of database technology
 * **D. Ensure loose coupling and independent deployment**
 
-## 7. 
-* A.
-* B.
-* C.
-* D.
+## 7. What is a major disadvantage of a Microservices architecture?
+* **A. Increase operational and infrastructure cost**
+* B. Slow development cycles for small team
+* C. Strict coupling between services
+* D. Inability to use different programming languages
 
 ## 8. 
 * A.
