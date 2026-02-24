@@ -60,11 +60,11 @@
 * C. The number of developers on a project
 * D. The execution speed of a database query
 
-## 11. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 11. Which of the following is an example of 'Functional Decomposition'?
+* **A. Splitting a system into Order, Payment and Catalog services**
+* B. Deploying the same code to 3 different servers
+* C. Creating different folders for CSS and JavaScript 
+* D. Splitting a database into multiple tables
 
 ## 12. 
 * A. 
