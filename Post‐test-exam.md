@@ -66,11 +66,11 @@
 * C. Writing business logic for the frontend applications
 * D. Reducing the cost of cloud storage
 
-## 12. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 12. What is the role of an 'Anti-Corruption Layer' (ACL) when integrating a new microservice with a legacy monolith?
+* **A. To translate between the modern service's domain model and the legacy system's model**
+* B. To act as a firewall against SQL injection attacks
+* C. To force the monolith to adopt microservices standards
+* D. To automatically delete old data from the legacy system 
 
 ## 13. 
 * A. 
