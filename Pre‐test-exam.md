@@ -24,11 +24,11 @@
 * C. Separating the UI from backend
 * D. Splitting serviecs based on code size
 
-## 5. 
-* A.
-* B.
-* C.
-* D.
+## 5. Which communication style is characterized by the sender waiting for a response before proceeding?
+* A. Asynchronous
+* **B. Synchronous**
+* C. Event streaming
+* D. Publish/Subscribe
 
 ## 6. 
 * A.
