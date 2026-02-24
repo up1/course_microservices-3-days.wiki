@@ -13,10 +13,10 @@
 * D. Lower initial development cost
 
 ## 3.Which concept from Domain-Driven Design (DDD) is most commonly used to define the boundaries of a microservice?
-* A.
-* B.
-* C.
-* D.
+* A. Ubiquitous language
+* B. Domain model
+* C. Value obbect
+* **D. Boundary context**
 
 ## 4. 
 * A.
