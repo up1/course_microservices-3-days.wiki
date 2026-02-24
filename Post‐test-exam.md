@@ -72,11 +72,11 @@
 * C. To force the monolith to adopt microservices standards
 * D. To automatically delete old data from the legacy system 
 
-## 13. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 13. In the context of 'Chaos Engineering', what is the purpose of 'Injecting Faults' into a production-like environment?
+* A. To save money by turn off unused services
+* B. To test to performance of system
+* C. To purpose lower the system's availability for maintenance
+* **D. To verify the system's resilience and ability to handle unexpected failures**
 
 ## 14. 
 * A. 
