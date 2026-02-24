@@ -18,23 +18,23 @@
 * C. All services must be consistent ay all time
 * **D. Provide 2 of 3 from Consistency, Availability and Partition tolerance**
 
-## 4. 
-* A.
-* B.
-* C.
-* D.
+## 4. Which design principle advocates for 'Smart Endpoints and Dumb Pipes'?
+* A. Layer architecture
+* B. Big ball of mud
+* **C. Microservices communication**
+* D. Hexagonal architecture
 
-## 5. 
-* A.
-* B.
-* C.
-* D.
+## 5. What is the primary purpose of a 'Circuit Breaker' in microservices?
+* A. To load balance requests across instances
+* B. To speed up database queries
+* C. To encrypt traffic between services
+* **D. To prevent a failure in one service from cascading to others**
 
-## 6. 
-* A.
-* B.
-* C.
-* D.
+## 6. CQRS (Command Query Responsibility Segregation) is best used when?
+* A. Data consistency is not important
+* B. You want to use a single SQL database for everything
+* **C. Read and write workload have very different performance requirements**
+* D. The system has very few users
 
 ## 7. 
 * A.
