@@ -1,4 +1,4 @@
-# Pre-test example
+# Pre-test exam
 
 ## 1. 
 
