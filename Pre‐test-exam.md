@@ -89,3 +89,33 @@
 * B. The preference of the lead architect
 * C. The speed of the network
 * **D. The communication structure of the organization**
+
+## 16. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 17. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 18. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 19. 
+* A. 
+* B. 
+* C. 
+* D. 
+
+## 20. 
+* A. 
+* B. 
+* C. 
+* D. 
