@@ -42,11 +42,11 @@
 * C. Strict coupling between services
 * D. Inability to use different programming languages
 
-## 8. 
-* A.
-* B.
-* C.
-* D.
+## 8. Which architectural metric refers to the degree to which elements inside a single module belong together?
+* A. Coupling
+* B. Abstraction
+* **C. Cohesion**
+* D. Extensibility
 
 ## 9. 
 * A.
