@@ -78,17 +78,17 @@
 * C. To purpose lower the system's availability for maintenance
 * **D. To verify the system's resilience and ability to handle unexpected failures**
 
-## 14. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 14. When designing for 'Read vs Write' (CQRS), what is a 'Read Model'?
+* **A. Denormalized data structure for UI view or query**
+* B. Replica of the main database that is strictly read-only
+* C. Set of unit tests for the database
+* D. Architectural diagram showing how data flows through the system
 
-## 15. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 15. Why is 'Database Sharding' harder to manage than a single large database?
+* **A. It requires complex logic to route queries and handle joins across shards **
+* B. It makes the database take up more physical space
+* C. It prevents the use of indexes
+* D. It forces the use of only NoSQL databases
 
 ## 16. 
 * A. 
