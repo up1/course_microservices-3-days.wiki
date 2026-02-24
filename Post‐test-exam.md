@@ -42,11 +42,11 @@
 * C. Microservices produce less log data
 * D. There are fewer tools for microservices
 
-## 8. 
-* A.
-* B.
-* C.
-* D.
+## 8. When applying the 'Database per Service' pattern, how should a system handle a business requirement that needs to join data from the 'Orders' service and the 'Customer' service?
+* **A. Implement API Composition to fetch data from both services and join them at the UI or Gateway level**
+* B. Denormalize all customer data into the Orders database to avoid the join entirely
+* C.Grant the Orders service read-only access to the Customer service's database
+* D. Create a shared view in a central database that both services use
 
 ## 9. 
 * A.
