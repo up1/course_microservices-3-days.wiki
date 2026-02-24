@@ -12,11 +12,11 @@
 * C. Clide-side join
 * D. Shared database
 
-## 3. 
-* A.
-* B.
-* C.
-* D.
+## 3. What does the 'CAP Theorem' suggest about distributed data systems?
+* A. Cloud-native app
+* B. Database performance
+* C. All services must be consistent ay all time
+* **D. Provide 2 of 3 from Consistency, Availability and Partition tolerance**
 
 ## 4. 
 * A.
