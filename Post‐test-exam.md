@@ -6,11 +6,11 @@
 * **C. Services a tightly coupled that they must be deployed together**
 * D. There are too many services for the deployment team
 
-## 2. 
-* A.
-* B.
-* C.
-* D.
+## 2. Which pattern is used to maintain data consistency across multiple services without distributed transactions?
+* A. Two-phase commit (2PC)
+* **B. Saga pattern**
+* C. Clide-side join
+* D. Shared database
 
 ## 3. 
 * A.
