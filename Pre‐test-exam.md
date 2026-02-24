@@ -15,14 +15,14 @@
 ## 3.Which concept from Domain-Driven Design (DDD) is most commonly used to define the boundaries of a microservice?
 * A. Ubiquitous language
 * B. Domain model
-* C. Value obbect
+* C. Value object
 * **D. Boundary context**
 
-## 4. 
-* A.
-* B.
-* C.
-* D.
+## 4. What is the primary goal of the 'Decomposition by Subdomain' pattern?
+* A. Reduce the number of network calls
+* **B. Aligning services with business capabilities**
+* C. Separating the UI from backend
+* D. Splitting serviecs based on code size
 
 ## 5. 
 * A.
