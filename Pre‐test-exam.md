@@ -108,14 +108,14 @@
 * C. It makes the service take longer to start
 * D. It forces the use of a single-threaded execution model
 
-## 19. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 19. Which of these is a first step in the Microservices design process?
+* **A. Identify boundary contexts**
+* B. Combining all databases into one large cluster
+* C. Buying the most expensive hardware available
+* D. Ensuring all services use the exact same version of a library
 
-## 20. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 20. Which software architecture metric measures the risk that a change in one service will break a consumer of that service?
+* A. Code coverage
+* B. Cyclomatic complexity
+* C. Response time
+* **D. Instability**
