@@ -48,23 +48,23 @@
 * C.Grant the Orders service read-only access to the Customer service's database
 * D. Create a shared view in a central database that both services use
 
-## 9. 
-* A.
-* B.
-* C.
-* D.
+## 9. Which component is primarily responsible for cross-cutting concerns like SSL termination, rate limiting, and request routing in a microservices cluster?
+* A. Configuration server
+* B. Service registry
+* C. Message broker
+* **D. API gateway**
 
-## 10. 
-* A.
-* B.
-* C.
-* D.
+## 10. In a distributed system, why is 'Idempotency' critical when implementing retries for service-to-service communication?
+* **A. It ensures that making the same request multiple times has the same effect as a single request**
+* B. It guarantees that the service will never fail during a retry
+* C. It allows services to skip the authentication step on subsequent calls
+* D. It reduces the total number of network packets sent during a retry
 
-## 11. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 11. A 'Service Mesh' is most useful for managing which aspect of a microservices environment?
+* A. Designing the database schema for each microservice
+* **B. Inter-service communication, observability, and security at the infrastructure level**
+* C. Writing business logic for the frontend applications
+* D. Reducing the cost of cloud storage
 
 ## 12. 
 * A. 
