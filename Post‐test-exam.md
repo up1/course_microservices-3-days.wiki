@@ -90,11 +90,11 @@
 * C. It prevents the use of indexes
 * D. It forces the use of only NoSQL databases
 
-## 16. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 16. In Microservices, what is 'Blue-Green Deployment' used for?
+* A. Monitoring the power usage of the server
+* **B. Reducing downtime and risk by running two identical production environments**
+* C. Changing the color theme of the user interface
+* D. Ensuring that the database is always consistent
 
 ## 17. 
 * A. 
