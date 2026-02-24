@@ -85,16 +85,16 @@
 * D. Reliability
 
 ## 15. Conway's Law suggests that software architecture will eventually reflect?
-* A. The cost of the licences
+* A. The cost of the licenses
 * B. The preference of the lead architect
 * C. The speed of the network
 * **D. The communication structure of the organization**
 
-## 16. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 16. When 'breaking the monolith,' what is the 'Strangler Fig' pattern?
+* A. Wraping the monolith in a container without changing its code
+* B. Scaling the monolith to 199 instances
+* C. Deleting the entire monolith and starting from scratch
+* **D. Gradually replacing parts of the monolith with new services until it is gone**
 
 ## 17. 
 * A. 
