@@ -36,11 +36,11 @@
 * **C. Read and write workload have very different performance requirements**
 * D. The system has very few users
 
-## 7. 
-* A.
-* B.
-* C.
-* D.
+## 7. Why is 'Observability' more difficult in Microservices than in Monoliths?
+* A. All services must share the same log file
+* **B. Requests cross multiple network boundaries and services**
+* C. Microservices produce less log data
+* D. There are fewer tools for microservices
 
 ## 8. 
 * A.
