@@ -72,20 +72,20 @@
 * C. Services share the same memory space
 * D. Services use the same global configuration file
 
-## 13. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 13. What was the main criticism of the Enterprise Service Bus (ESB) in SOA?
+* **A. It became a centralized bottleneck containing too much business logic**
+* B. It too cheap to implement
+* C. It didn't support XML
+* D. It only worked with Java
 
-## 14. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 14. Which metric describes how well a service can handle an increasing load by adding resources?
+* A. Maintainability
+* **B. Scalability**
+* C. Portability
+* D. Reliability
 
-## 15. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 15. Conway's Law suggests that software architecture will eventually reflect?
+* A. The cost of the licences
+* B. The preference of the lead architect
+* C. The speed of the network
+* **D. The communication structure of the organization**
