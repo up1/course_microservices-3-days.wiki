@@ -12,7 +12,49 @@
 * C. Reduce operational complexity
 * D. Lower initial development cost
 
-## 3.
+## 3.Which concept from Domain-Driven Design (DDD) is most commonly used to define the boundaries of a microservice?
+* A.
+* B.
+* C.
+* D.
+
+## 4. 
+* A.
+* B.
+* C.
+* D.
+
+## 5. 
+* A.
+* B.
+* C.
+* D.
+
+## 6. 
+* A.
+* B.
+* C.
+* D.
+
+## 7. 
+* A.
+* B.
+* C.
+* D.
+
+## 8. 
+* A.
+* B.
+* C.
+* D.
+
+## 9. 
+* A.
+* B.
+* C.
+* D.
+
+## 10. 
 * A.
 * B.
 * C.
