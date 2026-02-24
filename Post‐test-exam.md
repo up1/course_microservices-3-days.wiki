@@ -96,26 +96,27 @@
 * C. Changing the color theme of the user interface
 * D. Ensuring that the database is always consistent
 
-## 17. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 17. What is the main benefit of Asynchronous communication using a Message Broker?
+* A. Elimination of all network latency
+* B. Guarantee delivery in exactly 1 miliseconds
+* **C. Temporal decoupling (sender and receiver don't need to be online at the same time)**
+* D. Instant feedback to the user
 
-## 18. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 18. What is 'Backpressure' in a distributed system?
+* **A. A signal from a consumer to a producer to slow down the rate of data**
+* B. A security attack that floods the network
+* C. Increasing the CPU speed when the database is slow
+* D. Deleting old messages that haven't been read
 
-## 19. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 19. Which of these is a valid 'Pro' of Microservices?
+* A. Elimination of network failures
+* **B. Technological Heterogeneity (using different tech stacks)**
+* C. Simplify testing
+* D. Lower total cost of ownership
 
-## 20. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 20. Which of these is a significant 'Con' of the Microservices architecture?
+* **A. Difficulty in maintaining data consistency**
+* B. Being forced to use only one database technology
+* C. Code becoming too simple to understand
+* D. The inability to scale
+
