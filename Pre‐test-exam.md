@@ -48,11 +48,11 @@
 * **C. Cohesion**
 * D. Extensibility
 
-## 9. 
-* A.
-* B.
-* C.
-* D.
+## 9. In the evolution of architecture, what was a key difference between SOA(Service-Oriented Architecture) and Microservices?
+* **A. Microservices emphasize independent deployment and no shared data**
+* B. SOA does not use XML
+* C. Microservices require all services to use the same database
+* D. SOA is only for web application
 
 ## 10. 
 * A.
