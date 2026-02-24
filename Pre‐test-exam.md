@@ -96,17 +96,17 @@
 * C. Deleting the entire monolith and starting from scratch
 * **D. Gradually replacing parts of the monolith with new services until it is gone**
 
-## 17. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 17. What is a 'Chassis' pattern in microservices development?
+* **A. Reusable template or framework to handle cross-cutting concerns**
+* B. Physical server for microservices
+* C. Method for compressing database backup
+* D. Security firewall at the edge of the network
 
-## 18. 
-* A. 
-* B. 
-* C. 
-* D. 
+## 18. Why is 'High Cohesion' desirable within a single microservice?
+* A. It allows the service to connect to ten different databases
+* **B. It ensures that related logic changes together for a single reason**
+* C. It makes the service take longer to start
+* D. It forces the use of a single-threaded execution model
 
 ## 19. 
 * A. 
