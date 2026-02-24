@@ -85,7 +85,7 @@
 * D. Architectural diagram showing how data flows through the system
 
 ## 15. Why is 'Database Sharding' harder to manage than a single large database?
-* **A. It requires complex logic to route queries and handle joins across shards **
+* **A. It requires complex logic to route queries and handle joins across shards**
 * B. It makes the database take up more physical space
 * C. It prevents the use of indexes
 * D. It forces the use of only NoSQL databases
