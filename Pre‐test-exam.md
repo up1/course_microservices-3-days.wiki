@@ -54,8 +54,8 @@
 * C. Microservices require all services to use the same database
 * D. SOA is only for web application
 
-## 10. 
-* A.
-* B.
-* C.
-* D.
+## 10. In software architecture, what does 'Agility' primarily refer to?
+* A. The physical movement of hardware in a data center
+* **B. The ability to response quickly to change by deploying small features**
+* C. The number of developers on a project
+* D. The execution speed of a database query
