@@ -1,5 +1,5 @@
 Welcome to the course `Microservices workshop`
-
+* [Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
 * https://microservices.io/patterns/index.html
 * https://martinfowler.com/articles/microservices.html
 * https://samnewman.io/books/building_microservices/
